@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build your own digital chief of staff</title>
+<meta name="description" content="A free starter kit for setting up a digital chief of staff inside an approved AI tool.">
+<style>
+  :root { --bg:#F7F5F0; --ink:#14213D; --muted:#3D4A5C; --rule:#C9C2B4; --accent:#A35410; --card:#FFFFFF; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#14213D; --ink:#F7F5F0; --muted:#C9CFD8; --rule:#3D4A5C; --accent:#F2C79A; --card:#1C2B4D; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:18px/1.55 -apple-system, "Segoe UI", Arial, sans-serif; }
+  main { max-width:640px; margin:0 auto; padding:64px 16px 48px; }
+  h1 { font-family:Georgia, "Times New Roman", serif; font-size:clamp(30px, 6vw, 42px); line-height:1.15; margin:0 0 20px; }
+  h2 { font-size:15px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin:36px 0 12px; }
+  p { margin:0 0 16px; color:var(--muted); }
+  .lead { font-size:20px; color:var(--ink); }
+  .free { color:var(--accent); font-weight:600; }
+  .links { display:grid; gap:12px; }
+  .links a { display:block; background:var(--card); border:1px solid var(--rule); border-radius:10px; padding:16px 18px; color:var(--ink); text-decoration:none; }
+  .links a:hover, .links a:focus-visible { border-color:var(--accent); }
+  .links a:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+  .links b { display:block; font-size:19px; }
+  .links span { display:block; color:var(--muted); font-size:16px; margin-top:2px; }
+  ul { margin:0 0 16px; padding-left:22px; color:var(--muted); }
+  li { margin-bottom:6px; }
+  .video { position:relative; aspect-ratio:16/9; width:100%; max-width:100%; border-radius:10px; overflow:hidden; border:1px solid var(--rule); background:#000; }
+  .video iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+  .vcap { font-size:15px; margin:8px 0 16px; }
+  .vcap a { color:var(--accent); }
+  .ext { vertical-align:-1px; margin-left:3px; }
+  .vlink { text-decoration:none; padding:4px; margin-left:2px; }
+  .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .cta { display:flex; flex-wrap:wrap; align-items:center; gap:12px 18px; margin:26px 0 8px; }
+  .button { display:inline-block; background:var(--accent); color:var(--bg); font-weight:700; font-size:19px; text-decoration:none; border-radius:8px; padding:12px 26px; }
+  .button:hover { filter:brightness(1.08); }
+  .button:focus-visible { outline:3px solid var(--ink); outline-offset:3px; }
+  .cta span { font-size:16px; color:var(--muted); }
+  .more { list-style:none; padding:0; }
+  .more a { color:var(--accent); font-weight:600; }
+  .event { font-size:14px; letter-spacing:.02em; color:var(--muted); border-left:3px solid var(--accent); padding-left:12px; margin:0 0 22px; }
+  .stars { fill:#E4002B; vertical-align:0; margin-right:2px; }
+  .hero { margin:26px 0 8px; }
+  .hero img { width:100%; height:auto; display:block; border:1px solid var(--rule); border-radius:10px; }
+  .hero figcaption { font-size:15px; color:var(--muted); margin-top:8px; }
+  .fb { color:var(--accent); font-weight:600; }
+  footer { border-top:1px solid var(--rule); margin-top:40px; padding-top:16px; font-size:15px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Build your own digital chief of staff</h1>
+  <p class="lead">An AI assistant that reads your calendar, your email and the quick notes on your phone, gives you a short brief each morning, and learns how you work.</p>
+  <p class="lead">It catches what slips: the canceled meeting still on your calendar, two emails that disagree, the promise you jotted in a hallway.</p>
+  <p class="free">The kit is free. It runs in the AI assistant you already use for work.</p>
+
+  <p class="cta"><a class="button" href="setup.html">Start setup</a><span>Six steps, once. Then a short routine each morning.</span></p>
+
+  <figure class="hero"><a href="how-it-works.html"><img src="img/aha.jpg" width="1200" height="567" alt="Shorthand notes like 'told K summary by Fri' and 'T agenda before Thu', each turned into a full item: send Linda Kowalski, your boss, the summary by Friday, and the agenda for your 7:30 check-in with Tasha on Thursday. Below: on day 1 it asks whether K is Linda Kowalski. Every day after, it knows."></a></figure>
+
+  <h2>What you'll need</h2>
+  <ul>
+    <li>An approved AI tool that can read your email and calendar, such as Copilot, ChatGPT, Claude or Gemini.</li>
+    <li>A computer, for setup and the morning brief.</li>
+    <li>Your phone, for the note where you jot what you promised.</li>
+  </ul>
+
+  <h2>Before you start</h2>
+  <ul>
+    <li>Keep sensitive information out, such as health details or account numbers.</li>
+    <li>It's set up to draft only. You decide what gets sent, spent, deleted or promised.</li>
+  </ul>
+
+  <h2>See how it works</h2>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/kBukN4alUGs?rel=0" title="A program director's day with a digital chief of staff" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
+  <p class="vcap">4-minute video: a day with it. From the kit's medical version. It works the same in any job. <a class="vlink" href="https://youtu.be/kBukN4alUGs" target="_blank" rel="noopener" aria-label="Watch on YouTube (opens in a new tab)" title="Watch on YouTube"><svg class="ext" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M9 2h5v5M14 2 7.5 8.5M12 9.5V13a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/DIdhYjEIpjA?rel=0" title="Digital chief of staff: a morning brief that knows your work" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
+  <p class="vcap">2½-minute video: how the morning brief works, in the same made-up week. <a class="vlink" href="https://youtu.be/DIdhYjEIpjA" target="_blank" rel="noopener" aria-label="Watch on YouTube (opens in a new tab)" title="Watch on YouTube"><svg class="ext" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M9 2h5v5M14 2 7.5 8.5M12 9.5V13a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+  <ul class="more">
+    <li><a href="how-it-works.html">Walk-through</a>: fourteen slides, from what it catches to how to set it up</li>
+    <li><a href="https://drive.google.com/drive/folders/1M7gi6dXAHZfJ945iTgrR975mBdnmZaDv?usp=sharing" target="_blank" rel="noopener">The kit folder<svg class="ext" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M9 2h5v5M14 2 7.5 8.5M12 9.5V13a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr"> (opens in a new tab)</span></a>: the same material as files in Google Drive</li>
+  </ul>
+
+  <p>This is a pilot. It works today, and it changes as people try it. <a class="fb" href="https://docs.google.com/forms/d/e/1FAIpQLSdB54BkGXCVogc6Zrf1YZfwc8USef2N2hxbeK6C9oykxvJPBg/viewform?usp=pp_url&amp;entry.712081237=General+work+(petermosca.com/chief-of-staff)" target="_blank" rel="noopener">Send feedback<svg class="ext" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M9 2h5v5M14 2 7.5 8.5M12 9.5V13a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr"> (opens in a new tab)</span></a>: a short form, no sign-in needed.</p>
+
+  <footer>
+    <p><a href="sources.html">Sources</a>: the help pages behind it.</p>
+    <p>Peter Mosca works for a software company. This kit has no connection to it or to any AI company.</p>
+  </footer>
+</main>
+</body>
+</html>
